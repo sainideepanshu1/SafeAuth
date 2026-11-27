@@ -2,7 +2,6 @@
   "name": "safeauth",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
   "description": "SafeAuth - Beginner-friendly MERN Security Management System",
   "scripts": {
     "install:all": "npm --prefix server install && npm --prefix client install",

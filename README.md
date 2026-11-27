@@ -125,7 +125,7 @@ npm run client
 
 ## Deploying on Vercel (Frontend + Backend)
 
-`vercel.json` and `api/index.js` are configured so both the React frontend (`client/dist`) and Express API (`/api/*`) deploy together on one Vercel domain.
+`vercel.json` configures Vercel Services so both the Vite React frontend (`client`) and Express backend (`server`) deploy together under one Vercel project and domain.
 
 1. Import the GitHub repository into Vercel (keep Root Directory as `./`).
 2. Add these Environment Variables in **Vercel Project Settings → Environment Variables**:
