@@ -123,6 +123,20 @@ npm run client
 - Frontend URL: `http://localhost:5173`
 - Backend URL: `http://localhost:5000`
 
+## Deploying on Vercel (Frontend + Backend)
+
+`vercel.json` and `api/index.js` are configured so both the React frontend (`client/dist`) and Express API (`/api/*`) deploy together on one Vercel domain.
+
+1. Import the GitHub repository into Vercel (keep Root Directory as `./`).
+2. Add these Environment Variables in **Vercel Project Settings → Environment Variables**:
+   - `MONGODB_URI` (your MongoDB Atlas connection string)
+   - `JWT_SECRET` (at least 32 random characters)
+   - `CLIENT_URL` (`https://<your-vercel-project>.vercel.app`, without trailing slash)
+   - `NODE_ENV` (`production`)
+   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`
+3. Deploy from Vercel.
+4. To create your first admin in MongoDB Atlas, run `npm run seed` locally once with `MONGODB_URI` pointing to your Atlas cluster (plus `ADMIN_EMAIL` and `ADMIN_PASSWORD`).
+
 ## API Endpoint Overview
 
 ### Authentication (`/api/auth`)
